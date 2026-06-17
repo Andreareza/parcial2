@@ -1,0 +1,130 @@
+body{
+	font-family: Arial, sans-serif;
+	background-color: #f5f5f5;
+	padding: 40px;
+	max-width: 800px;
+	margin: auto;
+}
+
+h1{
+	color: #2c3e50;
+	font-size: 32pz;
+}
+
+h2{
+	color: #2c3e50;
+	margin-top: 30px;
+}
+
+h3{
+	color: #555;
+	margin-top: 25px;
+	margin-bottom: 5px;
+}
+
+p{
+	line-height: 1.6;
+	color: #333;
+	background: white;
+	padding: 15px;
+	border-radius: 5px;
+}
+
+a{
+	color: #3498db;
+	text-decoration: none;
+	font-weight: bold;
+}
+
+a:hover{
+	text-decoration: underline;
+} 
+
+img{
+	width: 200px;
+	border: 2px solid #ddd;
+	border-radius: 5px;
+	margin-top: 5px;
+	display: block;
+}
+
+img:hover{
+	border-color: #3498db;
+}
+
+.perfil{
+	width: 120px;
+	height: 120px;
+	border-radius: 50%;
+	border: 3px solid white;
+	object-fit: cover;
+	display: block;
+	margin-bottom: 15px;
+}
+
+.foto-perfil{
+	width: 120px;
+	height: 120px;
+	border-radius: 50%;
+	object-fit: cover;
+	border: 3px solid white;
+}
+
+/* Polaroid Pro para Andrea */
+.andrea-polaroid-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 35px;
+    margin: 30px 0;
+    padding: 20px;
+}
+
+.andrea-polaroid {
+    background: #fff;
+    padding: 15px 15px 40px 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    border: 1px solid #ddd;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.andrea-polaroid:hover {
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.25);
+    z-index: 10;
+}
+
+/* Cintita de arriba estilo masking tape */
+.andrea-polaroid::before {
+    content: ‘’;
+    position: absolute;
+    top: -12px;
+    left: 50%;
+    transform: translateX(-50%) rotate(-2deg);
+    width: 80px;
+    height: 25px;
+    background: rgba(255,255,255,0.7);
+    border: 1px solid rgba(0,0,0,0.1);
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.andrea-polaroid img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+    border: 1px solid #eee;
+}
+
+.andrea-polaroid h4 {
+    font-family: ‘Montserrat’, cursive;
+    font-size: 20px;
+    color: #333;
+    text-align: center;
+    margin: 15px 0 5px 0;
+    font-weight: 600;
+}
+
+.andrea-polaroid a {
+    text-decoration: none;
+}
